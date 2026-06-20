@@ -1,0 +1,20 @@
+# Credenciales y secretos
+*.env
+.env
+**/credentials.json
+**/*-key.json
+
+# Datos (no se suben datasets pesados a git)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Docker
+*.log
